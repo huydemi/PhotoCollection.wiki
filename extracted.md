@@ -6,7 +6,7 @@
 - Material+Motion
 - Layout
 - Color
-- Icons
+- Icon
 
 ***
 
